@@ -1,0 +1,39 @@
+{
+  "../node_modules/jspdf/dist/jspdf.es.min.js -> canvg": {
+    "id": 34137,
+    "files": [
+      "static/chunks/bc98253f.b4e66dfc08abe763.js",
+      "static/chunks/8255.9da90b8b14e8d922.js"
+    ]
+  },
+  "../node_modules/jspdf/dist/jspdf.es.min.js -> dompurify": {
+    "id": 10822,
+    "files": [
+      "static/chunks/822.1e6b5f64470b5c02.js"
+    ]
+  },
+  "../node_modules/jspdf/dist/jspdf.es.min.js -> html2canvas": {
+    "id": 52699,
+    "files": [
+      "static/chunks/ad2866b8-a4659a388c5e0680.js"
+    ]
+  },
+  "kit/hooks/data/estimateMaker.ts -> @/kit/services/axiosService": {
+    "id": 12768,
+    "files": []
+  },
+  "views/estimateMaker/EstimateMaker.tsx -> @/kit/hooks/data/b2bPrice": {
+    "id": 53025,
+    "files": [
+      "static/chunks/3025.cb42c535d3d59dd7.js"
+    ]
+  },
+  "views/processTemplateBuilder/AddUpdateStepModal.tsx -> @/kit/hooks/data/fetchers": {
+    "id": 56257,
+    "files": []
+  },
+  "views/processTemplateBuilder/ProcessTemplateForm.tsx -> @/kit/hooks/data/fetchers": {
+    "id": 56257,
+    "files": []
+  }
+}

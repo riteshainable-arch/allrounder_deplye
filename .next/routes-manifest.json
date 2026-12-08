@@ -1,0 +1,815 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "dynamicRoutes": [
+    {
+      "page": "/b2b-customers/[id]/pricing",
+      "regex": "^/b2b\\-customers/([^/]+?)/pricing(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/b2b\\-customers/(?<nxtPid>[^/]+?)/pricing(?:/)?$"
+    },
+    {
+      "page": "/category-kpis/[label]",
+      "regex": "^/category\\-kpis/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlabel": "nxtPlabel"
+      },
+      "namedRegex": "^/category\\-kpis/(?<nxtPlabel>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/customer-segments/customer-segment/[id]",
+      "regex": "^/customer\\-segments/customer\\-segment/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/customer\\-segments/customer\\-segment/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/estimate-maker/[id]",
+      "regex": "^/estimate\\-maker/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/estimate\\-maker/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/inventory/posting-logs/[id]",
+      "regex": "^/inventory/posting\\-logs/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/inventory/posting\\-logs/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/inventory/stock-ledger/item/[itemCode]",
+      "regex": "^/inventory/stock\\-ledger/item/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPitemCode": "nxtPitemCode"
+      },
+      "namedRegex": "^/inventory/stock\\-ledger/item/(?<nxtPitemCode>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/inventory/stock-ledger/[id]",
+      "regex": "^/inventory/stock\\-ledger/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/inventory/stock\\-ledger/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/inventory/summary/[itemCode]/[storeId]",
+      "regex": "^/inventory/summary/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPitemCode": "nxtPitemCode",
+        "nxtPstoreId": "nxtPstoreId"
+      },
+      "namedRegex": "^/inventory/summary/(?<nxtPitemCode>[^/]+?)/(?<nxtPstoreId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/product-management/new-product/edit/[id]",
+      "regex": "^/product\\-management/new\\-product/edit/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/product\\-management/new\\-product/edit/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/quiz/[id]",
+      "regex": "^/quiz/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/quiz/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/sales-order/[id]",
+      "regex": "^/sales\\-order/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/sales\\-order/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/super-admin/tenants/[id]",
+      "regex": "^/super\\-admin/tenants/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/super\\-admin/tenants/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/survey/edit/[id]",
+      "regex": "^/survey/edit/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/survey/edit/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/all-reports/advance-slips-report",
+      "regex": "^/all\\-reports/advance\\-slips\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/advance\\-slips\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/billing-schemes-cashier-report",
+      "regex": "^/all\\-reports/billing\\-schemes\\-cashier\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/billing\\-schemes\\-cashier\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/cashier-collection-report",
+      "regex": "^/all\\-reports/cashier\\-collection\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/cashier\\-collection\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/invoices-report",
+      "regex": "^/all\\-reports/invoices\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/invoices\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/itemstock-report",
+      "regex": "^/all\\-reports/itemstock\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/itemstock\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/loyalty-ledger-report",
+      "regex": "^/all\\-reports/loyalty\\-ledger\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/loyalty\\-ledger\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/loyalty-report",
+      "regex": "^/all\\-reports/loyalty\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/loyalty\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/markdown-report",
+      "regex": "^/all\\-reports/markdown\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/markdown\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/outstanding-report",
+      "regex": "^/all\\-reports/outstanding\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/outstanding\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/po-summary-report",
+      "regex": "^/all\\-reports/po\\-summary\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/po\\-summary\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/sale-returns-report",
+      "regex": "^/all\\-reports/sale\\-returns\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/sale\\-returns\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/status-report",
+      "regex": "^/all\\-reports/status\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/status\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/transfer-report",
+      "regex": "^/all\\-reports/transfer\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/transfer\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-reports/wheel-ticket-report",
+      "regex": "^/all\\-reports/wheel\\-ticket\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/wheel\\-ticket\\-report(?:/)?$"
+    },
+    {
+      "page": "/all-transfers",
+      "regex": "^/all\\-transfers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-transfers(?:/)?$"
+    },
+    {
+      "page": "/audience-maker",
+      "regex": "^/audience\\-maker(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/audience\\-maker(?:/)?$"
+    },
+    {
+      "page": "/b2b-customers",
+      "regex": "^/b2b\\-customers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/b2b\\-customers(?:/)?$"
+    },
+    {
+      "page": "/b2b-prices",
+      "regex": "^/b2b\\-prices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/b2b\\-prices(?:/)?$"
+    },
+    {
+      "page": "/bom-builder",
+      "regex": "^/bom\\-builder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/bom\\-builder(?:/)?$"
+    },
+    {
+      "page": "/brand-analysis",
+      "regex": "^/brand\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/brand\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/busy",
+      "regex": "^/busy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy(?:/)?$"
+    },
+    {
+      "page": "/busy/customers",
+      "regex": "^/busy/customers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/customers(?:/)?$"
+    },
+    {
+      "page": "/busy/items",
+      "regex": "^/busy/items(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/items(?:/)?$"
+    },
+    {
+      "page": "/busy/mrp-stock",
+      "regex": "^/busy/mrp\\-stock(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/mrp\\-stock(?:/)?$"
+    },
+    {
+      "page": "/busy/price-options",
+      "regex": "^/busy/price\\-options(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/price\\-options(?:/)?$"
+    },
+    {
+      "page": "/busy/purchase-invoices",
+      "regex": "^/busy/purchase\\-invoices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/purchase\\-invoices(?:/)?$"
+    },
+    {
+      "page": "/busy/purchase-orders",
+      "regex": "^/busy/purchase\\-orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/purchase\\-orders(?:/)?$"
+    },
+    {
+      "page": "/busy/push-invoices",
+      "regex": "^/busy/push\\-invoices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/push\\-invoices(?:/)?$"
+    },
+    {
+      "page": "/busy/sale-invoices",
+      "regex": "^/busy/sale\\-invoices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/sale\\-invoices(?:/)?$"
+    },
+    {
+      "page": "/busy/sales-orders",
+      "regex": "^/busy/sales\\-orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/sales\\-orders(?:/)?$"
+    },
+    {
+      "page": "/busy/settings",
+      "regex": "^/busy/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/settings(?:/)?$"
+    },
+    {
+      "page": "/busy/stock-sync",
+      "regex": "^/busy/stock\\-sync(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/stock\\-sync(?:/)?$"
+    },
+    {
+      "page": "/busy/sync-logs",
+      "regex": "^/busy/sync\\-logs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/sync\\-logs(?:/)?$"
+    },
+    {
+      "page": "/category-kpis",
+      "regex": "^/category\\-kpis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/category\\-kpis(?:/)?$"
+    },
+    {
+      "page": "/comparison",
+      "regex": "^/comparison(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/comparison(?:/)?$"
+    },
+    {
+      "page": "/coupons/coupon",
+      "regex": "^/coupons/coupon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coupons/coupon(?:/)?$"
+    },
+    {
+      "page": "/coupons/global-coupon",
+      "regex": "^/coupons/global\\-coupon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coupons/global\\-coupon(?:/)?$"
+    },
+    {
+      "page": "/coupons/wheel-coupon",
+      "regex": "^/coupons/wheel\\-coupon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coupons/wheel\\-coupon(?:/)?$"
+    },
+    {
+      "page": "/customer-segments/customer-report",
+      "regex": "^/customer\\-segments/customer\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/customer\\-segments/customer\\-report(?:/)?$"
+    },
+    {
+      "page": "/customer-segments/customer-segment",
+      "regex": "^/customer\\-segments/customer\\-segment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/customer\\-segments/customer\\-segment(?:/)?$"
+    },
+    {
+      "page": "/customer-segments/customer-segment-form",
+      "regex": "^/customer\\-segments/customer\\-segment\\-form(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/customer\\-segments/customer\\-segment\\-form(?:/)?$"
+    },
+    {
+      "page": "/database-seeding",
+      "regex": "^/database\\-seeding(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/database\\-seeding(?:/)?$"
+    },
+    {
+      "page": "/demand-dashboard",
+      "regex": "^/demand\\-dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/demand\\-dashboard(?:/)?$"
+    },
+    {
+      "page": "/estimate-maker",
+      "regex": "^/estimate\\-maker(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/estimate\\-maker(?:/)?$"
+    },
+    {
+      "page": "/estimate-maker/create",
+      "regex": "^/estimate\\-maker/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/estimate\\-maker/create(?:/)?$"
+    },
+    {
+      "page": "/forecasting",
+      "regex": "^/forecasting(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/forecasting(?:/)?$"
+    },
+    {
+      "page": "/inventory/inventory-management",
+      "regex": "^/inventory/inventory\\-management(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/inventory\\-management(?:/)?$"
+    },
+    {
+      "page": "/inventory/inventory-status",
+      "regex": "^/inventory/inventory\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/inventory\\-status(?:/)?$"
+    },
+    {
+      "page": "/inventory/posting-logs",
+      "regex": "^/inventory/posting\\-logs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/posting\\-logs(?:/)?$"
+    },
+    {
+      "page": "/inventory/price-change-logs",
+      "regex": "^/inventory/price\\-change\\-logs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/price\\-change\\-logs(?:/)?$"
+    },
+    {
+      "page": "/inventory/price-manager",
+      "regex": "^/inventory/price\\-manager(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/price\\-manager(?:/)?$"
+    },
+    {
+      "page": "/inventory/stock-ledger",
+      "regex": "^/inventory/stock\\-ledger(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/stock\\-ledger(?:/)?$"
+    },
+    {
+      "page": "/inventory/summary",
+      "regex": "^/inventory/summary(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory/summary(?:/)?$"
+    },
+    {
+      "page": "/inventory-dashboard",
+      "regex": "^/inventory\\-dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory\\-dashboard(?:/)?$"
+    },
+    {
+      "page": "/inventory-transfer",
+      "regex": "^/inventory\\-transfer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory\\-transfer(?:/)?$"
+    },
+    {
+      "page": "/inventory-transfer/view",
+      "regex": "^/inventory\\-transfer/view(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inventory\\-transfer/view(?:/)?$"
+    },
+    {
+      "page": "/invoice-analysis",
+      "regex": "^/invoice\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/invoice\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/loyalty",
+      "regex": "^/loyalty(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty(?:/)?$"
+    },
+    {
+      "page": "/loyalty/daily-report",
+      "regex": "^/loyalty/daily\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty/daily\\-report(?:/)?$"
+    },
+    {
+      "page": "/loyalty/excluded-items",
+      "regex": "^/loyalty/excluded\\-items(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty/excluded\\-items(?:/)?$"
+    },
+    {
+      "page": "/loyalty/reward-items",
+      "regex": "^/loyalty/reward\\-items(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty/reward\\-items(?:/)?$"
+    },
+    {
+      "page": "/loyalty/settings",
+      "regex": "^/loyalty/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty/settings(?:/)?$"
+    },
+    {
+      "page": "/loyalty/tiers",
+      "regex": "^/loyalty/tiers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/loyalty/tiers(?:/)?$"
+    },
+    {
+      "page": "/offer-maker",
+      "regex": "^/offer\\-maker(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/offer\\-maker(?:/)?$"
+    },
+    {
+      "page": "/offer-maker/items",
+      "regex": "^/offer\\-maker/items(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/offer\\-maker/items(?:/)?$"
+    },
+    {
+      "page": "/offer-results",
+      "regex": "^/offer\\-results(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/offer\\-results(?:/)?$"
+    },
+    {
+      "page": "/operation-metrics",
+      "regex": "^/operation\\-metrics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/operation\\-metrics(?:/)?$"
+    },
+    {
+      "page": "/po-order-status",
+      "regex": "^/po\\-order\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/po\\-order\\-status(?:/)?$"
+    },
+    {
+      "page": "/po-recommendation",
+      "regex": "^/po\\-recommendation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/po\\-recommendation(?:/)?$"
+    },
+    {
+      "page": "/pointofsale",
+      "regex": "^/pointofsale(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pointofsale(?:/)?$"
+    },
+    {
+      "page": "/poorder",
+      "regex": "^/poorder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/poorder(?:/)?$"
+    },
+    {
+      "page": "/process-template-builder",
+      "regex": "^/process\\-template\\-builder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/process\\-template\\-builder(?:/)?$"
+    },
+    {
+      "page": "/product-analysis",
+      "regex": "^/product\\-analysis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-analysis(?:/)?$"
+    },
+    {
+      "page": "/product-management/assign-vendor",
+      "regex": "^/product\\-management/assign\\-vendor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/assign\\-vendor(?:/)?$"
+    },
+    {
+      "page": "/product-management/draft",
+      "regex": "^/product\\-management/draft(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/draft(?:/)?$"
+    },
+    {
+      "page": "/product-management/field-management",
+      "regex": "^/product\\-management/field\\-management(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/field\\-management(?:/)?$"
+    },
+    {
+      "page": "/product-management/new-product",
+      "regex": "^/product\\-management/new\\-product(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/new\\-product(?:/)?$"
+    },
+    {
+      "page": "/product-management/new-product/add",
+      "regex": "^/product\\-management/new\\-product/add(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/new\\-product/add(?:/)?$"
+    },
+    {
+      "page": "/product-management/productlist",
+      "regex": "^/product\\-management/productlist(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/product\\-management/productlist(?:/)?$"
+    },
+    {
+      "page": "/production-batch",
+      "regex": "^/production\\-batch(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/production\\-batch(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/club-overview",
+      "regex": "^/profit\\-sharing/club\\-overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/club\\-overview(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/customer-report",
+      "regex": "^/profit\\-sharing/customer\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/customer\\-report(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/month-report",
+      "regex": "^/profit\\-sharing/month\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/month\\-report(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/partner-credit-ledger",
+      "regex": "^/profit\\-sharing/partner\\-credit\\-ledger(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/partner\\-credit\\-ledger(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/partner-payouts",
+      "regex": "^/profit\\-sharing/partner\\-payouts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/partner\\-payouts(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/partners",
+      "regex": "^/profit\\-sharing/partners(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/partners(?:/)?$"
+    },
+    {
+      "page": "/profit-sharing/subcriptions-vise-report",
+      "regex": "^/profit\\-sharing/subcriptions\\-vise\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profit\\-sharing/subcriptions\\-vise\\-report(?:/)?$"
+    },
+    {
+      "page": "/promocode",
+      "regex": "^/promocode(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/promocode(?:/)?$"
+    },
+    {
+      "page": "/sales-order",
+      "regex": "^/sales\\-order(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sales\\-order(?:/)?$"
+    },
+    {
+      "page": "/sales-order/create",
+      "regex": "^/sales\\-order/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sales\\-order/create(?:/)?$"
+    },
+    {
+      "page": "/setup-health",
+      "regex": "^/setup\\-health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/setup\\-health(?:/)?$"
+    },
+    {
+      "page": "/store-management",
+      "regex": "^/store\\-management(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/store\\-management(?:/)?$"
+    },
+    {
+      "page": "/store-management/new-store",
+      "regex": "^/store\\-management/new\\-store(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/store\\-management/new\\-store(?:/)?$"
+    },
+    {
+      "page": "/store-management/store-list",
+      "regex": "^/store\\-management/store\\-list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/store\\-management/store\\-list(?:/)?$"
+    },
+    {
+      "page": "/super-admin",
+      "regex": "^/super\\-admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/super\\-admin(?:/)?$"
+    },
+    {
+      "page": "/super-admin/login",
+      "regex": "^/super\\-admin/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/super\\-admin/login(?:/)?$"
+    },
+    {
+      "page": "/super-admin/tenants",
+      "regex": "^/super\\-admin/tenants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/super\\-admin/tenants(?:/)?$"
+    },
+    {
+      "page": "/survey",
+      "regex": "^/survey(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/survey(?:/)?$"
+    },
+    {
+      "page": "/survey/create",
+      "regex": "^/survey/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/survey/create(?:/)?$"
+    },
+    {
+      "page": "/system-settings",
+      "regex": "^/system\\-settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/system\\-settings(?:/)?$"
+    },
+    {
+      "page": "/transfer-management/new-transfer",
+      "regex": "^/transfer\\-management/new\\-transfer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/transfer\\-management/new\\-transfer(?:/)?$"
+    },
+    {
+      "page": "/uploads-management/import-purchase",
+      "regex": "^/uploads\\-management/import\\-purchase(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/uploads\\-management/import\\-purchase(?:/)?$"
+    },
+    {
+      "page": "/uploads-management/import-sale",
+      "regex": "^/uploads\\-management/import\\-sale(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/uploads\\-management/import\\-sale(?:/)?$"
+    },
+    {
+      "page": "/uploads-management/import-stock",
+      "regex": "^/uploads\\-management/import\\-stock(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/uploads\\-management/import\\-stock(?:/)?$"
+    },
+    {
+      "page": "/user-management",
+      "regex": "^/user\\-management(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/user\\-management(?:/)?$"
+    },
+    {
+      "page": "/vendor-management",
+      "regex": "^/vendor\\-management(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vendor\\-management(?:/)?$"
+    },
+    {
+      "page": "/vendor-performance-report",
+      "regex": "^/vendor\\-performance\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vendor\\-performance\\-report(?:/)?$"
+    },
+    {
+      "page": "/warehouse-management/warehouse-list",
+      "regex": "^/warehouse\\-management/warehouse\\-list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/warehouse\\-management/warehouse\\-list(?:/)?$"
+    },
+    {
+      "page": "/warehouse-management/warehouse-store",
+      "regex": "^/warehouse\\-management/warehouse\\-store(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/warehouse\\-management/warehouse\\-store(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}

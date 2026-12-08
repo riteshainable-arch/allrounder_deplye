@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[489],{5464:(e,s,l)=>{Promise.resolve().then(l.bind(l,14913))},14913:(e,s,l)=>{"use strict";l.d(s,{default:()=>n});var r=l(95155);let n=e=>{let{children:s}=e;return(0,r.jsx)("div",{className:"min-h-screen w-full",children:s})}}},e=>{var s=s=>e(e.s=s);e.O(0,[8441,1684,7358],()=>s(5464)),_N_E=e.O()}]);
