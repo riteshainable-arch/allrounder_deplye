@@ -308,6 +308,12 @@
       "namedRegex": "^/busy/sale\\-invoices(?:/)?$"
     },
     {
+      "page": "/busy/sale-returns",
+      "regex": "^/busy/sale\\-returns(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/busy/sale\\-returns(?:/)?$"
+    },
+    {
       "page": "/busy/sales-orders",
       "regex": "^/busy/sales\\-orders(?:/)?$",
       "routeKeys": {},
