@@ -200,6 +200,12 @@
       "namedRegex": "^/all\\-reports/sale\\-returns\\-report(?:/)?$"
     },
     {
+      "page": "/all-reports/settlement-report",
+      "regex": "^/all\\-reports/settlement\\-report(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/all\\-reports/settlement\\-report(?:/)?$"
+    },
+    {
       "page": "/all-reports/status-report",
       "regex": "^/all\\-reports/status\\-report(?:/)?$",
       "routeKeys": {},
