@@ -152,12 +152,6 @@
       "namedRegex": "^/all\\-reports/cashier\\-collection\\-report(?:/)?$"
     },
     {
-      "page": "/all-reports/customer-points-report",
-      "regex": "^/all\\-reports/customer\\-points\\-report(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/all\\-reports/customer\\-points\\-report(?:/)?$"
-    },
-    {
       "page": "/all-reports/invoices-report",
       "regex": "^/all\\-reports/invoices\\-report(?:/)?$",
       "routeKeys": {},
